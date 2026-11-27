@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Achanta%20Satya%20Karthik&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20Engineer%20%7C%20LLM%20Agents%20%26%20Evaluation%20%7C%205×%20IEEE%20Author&descAlignY=55&descSize=18"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Achanta%20Satya%20Karthik&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20Engineer%20%7C%20LLM%20Agents%20and%20Evaluation%20%7C%205×%20IEEE%20Author&descAlignY=55&descSize=18"/>
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=6AD3F7&center=true&vCenter=true&width=650&lines=Do+LLM+agents+trust+evidence+or+marketing%3F;RAG+%7C+Agents+%7C+Evaluation;Investigating+the+weird+results%2C+not+hiding+them+%F0%9F%94%8D" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=6AD3F7&center=true&vCenter=true&width=800&lines=Do+LLM+agents+trust+evidence+or+marketing%3F;RAG+%7C+Agents+%7C+Evaluation;Investigating+the+weird+results%2C+not+hiding+them+%F0%9F%94%8D" alt="Typing SVG" />
 </div>
 
 <br/>
