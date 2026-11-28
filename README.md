@@ -42,8 +42,8 @@ karthik = {
 
 ## 🚀 Featured Projects
 
-### 🧪 Agent Evidence Trust: do LLM agents trust independent benchmarks over vendor claims?
-<sub>Code and data going public in the next few days.</sub>
+### 🧪 [Agent Evidence Trust](https://github.com/karthik-1604/agent-evidence-trust): do LLM agents trust independent benchmarks over vendor claims?
+[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github)](https://github.com/karthik-1604/agent-evidence-trust)
 
 Agents now pick their own tools. I tested what sways that choice: marketing praise, vendor-reported
 numbers, or an independent benchmark.
